@@ -39,7 +39,7 @@ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH=<path-to-your-
 
 ## Mali kernel driver :
 
-The mali support is splitted in 2 parts, a kernel module and a userspace library. The patches added to this [repository](https://github.com/superna9999/meson_gx_mali_450/tree/DX910-SW-99002-r7p0-00rel1_meson_gx) provides the mali platform driver for the meson gxl family. The patches also fix a few problems when compiling the Mali driver with recent kernels:
+The mali support is split in 2 parts, a kernel module and a userspace library. The patches added to this [repository](https://github.com/superna9999/meson_gx_mali_450/tree/DX910-SW-99002-r7p0-00rel1_meson_gx) provides the mali platform driver for the meson gxl family. The patches also fix a few problems when compiling the Mali driver with recent kernels:
 ```
 git clone https://github.com/superna9999/meson_gx_mali_450 -b DX910-SW-99002-r7p0-00rel1_meson_gx
 pushd meson_gx_mali_450
@@ -104,7 +104,7 @@ These hacks have been replaced so ioquake run our fbdev/mali enabled platform:
 
 ```
 # git clone -b meson-gx https://github.com/superna9999/ioq3
-# popd ioq3
+# pushd ioq3
 # make SDL_LIBS="-L /usr/local/lig -Wl,-rpath,/usr/local/lib -lSDL2" SDL_CFLAGS="-I/usr/local/include/SDL2" PLATFORM_HACK=gles BUILD_RENDERER_OPENGL2=0 USE_RENDERER_DLOPEN=0
 ```
 ## Quake3 demo resources :

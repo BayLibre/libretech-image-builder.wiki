@@ -18,9 +18,9 @@ The rest of this note is meant to provide some explanation about the important c
 
 We are using the kernel provided on libretech-linux. This kernel is derived for the v4.14 stable release and is often updated with bug fixes. Compared to the vanilla 4.14 kernel, it contains:
   * Some fixes critical to libretech-cc which are not yet part of the stable release
-  * Vpu power domain patches - necessary to use u-boot mainline
-  * Early usb support for the gxl family by Martin Blumenstingl
-  * Early hdmi audio support (WIP)
+  * VPU power domain patches - necessary to use u-boot mainline
+  * Early USB support for the GXL family by Martin Blumenstingl
+  * Early HDMI audio support (WIP)
 
 Here are the steps to build this kernel:
 ```

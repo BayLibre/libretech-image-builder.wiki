@@ -1,6 +1,4 @@
-This technical note is focused on enabling the opengl acceleration provided by the mali on the libretech-cc s905x, through the fbdev userspace api.
-
-<Say something about the difference FBDEV/GBM / FBDEV DRM limitation/problems>
+This technical note is focused on enabling the opengl acceleration provided by the mali on the libretech-cc s905x, through the fbdev userspace api. Fbdev is the legacy interface to the framebuffer, it does not export all the capabilities of a DRM driver. For example, as of today, changing the screen resolution of DRM driver through the fbdev interface is not possible. New application should consider using GBM instead of fbdev.
 
 By itself, enabling the mali on a gxl platform is not a very complicated task. However, setting up the root filesystem from scratch can be a bit confusing. This part has been deliberately omitted in this article.
 

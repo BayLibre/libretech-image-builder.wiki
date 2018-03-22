@@ -1,5 +1,3 @@
-====== Mali Opengl on the libretech-cc s905x using GBM with LibreELEC/Kodi ======
-
 This technical note is focused on enabling the opengl acceleration provided by the mali on the libretech-cc s905x, within the LibreELEC distribution enabling the GBM OpenGL interface with Kodi. 
 
 The GBM (Graphic Buffer Management) API is a thin layer over DRM KMS (Linux Direct Rendering Manager - Kernel ModeSetting API) to handle the OpenGL buffers allocation without the overhead of having a compositor/desktop in between (X11 or Wayland Compositor for example). This can be resumed as a modern OpenGL FBDEV, because it permits full usage of the DRM KMS API with OpenGL acceleration.
@@ -9,9 +7,9 @@ We won't explain in details the DRM KMS/GBM Kodi implementation nor the LibreELE
 
 If you want to play with this LibreELEC image using GBM, please download [[https://drive.google.com/open?id=1o_eXVFGdLzpa5EJM1T-djespqOSLh9QK|this image]] and flash it on an sdcard:
 
-<code bash>
+```
 zcat your-image.img.gz | sudo dd of=<path-to-your-sdcard> bs=4M
-</code>
+```
 
 Plug the sdcard, power on the board and the LibreELEC splash screen should appear on the screen a few seconds later. The system will reboot once after preparing the SDCard data partition, then the Kodi interface will appear !
 If you have a HDMI CEC Enabled TV, you can wait until Kodi connects to the TV and control Kodi from the TV remote, or you can plug a Mouse to control the interface.
@@ -31,9 +29,10 @@ Please refer to https://libreelec.wiki/compile to prepare your host machine for 
 A feature branch was created by the LibreELEC project to host a full-mainline based Amlogic support, the branch is called Amlogic. The temporary Project name is : ''Amlogic_GX''
 
 You can download it by using GIT :
-<code bash>
+
+```
 git clone https://github.com/LibreELEC/LibreELEC.tv.git -b amlogic
-</code>
+```
 
 The branch is based using the following :
   * linux mainline 4.16 (was 4.14 initially) with patches to support USB, Audio and WiP/Recently Merged feature
@@ -47,11 +46,12 @@ In the source, you will find the package files in : ''projects/Amlogic_GX''
 One more thing, the scripts can generate a 32bit or 64bit image ! This means you can build a LibreELEC image build in 32bit ARM (for compatibility for some Kodi extensions for example) or 64bit to leverage the new 64bit AArch64 ARM Architecture ! 
 
 To build, you will simply need to run :
-<code bash>
+
+```
 make ARCH=arm PROJECT=Amlogic_GX DEVICE=LePotato image
     OR
 make ARCH=aarch64 PROJECT=Amlogic_GX DEVICE=LePotato image
-</code>
+```
 
 And wait ! Be careful to have enough free disk space, the build directory can take up to 20Gbytes since everything is rebuilt from source : compilers, kernel, ...
 
@@ -59,9 +59,10 @@ When finished, the SDCard image will be available in the target/ directory, for 
 ''LibreELEC-LePotato.arm-9.0-devel-20180302173250-r28232-gcbf4d97-libretech-cc.img.gz''
 
 Simply copy the file on the SDCard using (if your SDCard is on /dev/mmcblk0) :
-<code bash>
+
+```
 zcat target/LibreELEC-LePotato.arm-9.0-devel-*.img.gz | sudo dd of=/dev/mmcblk0
-</code>
+```
 
 Remove the eventual eMMC of the boardm insert the microSDCard, wait the second reboot and enjoy !
 

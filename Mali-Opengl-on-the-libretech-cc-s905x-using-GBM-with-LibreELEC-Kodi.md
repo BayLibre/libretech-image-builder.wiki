@@ -33,7 +33,7 @@ The build system is custom, bash scripts based, and based on the OpenELEC projec
 
 Please refer to https://libreelec.wiki/compile to prepare your host machine for building the LibreELEC distribution.
 
-==== Building GBM LibreELEC for LibreTech-CC board : ====
+## Building GBM LibreELEC for LibreTech-CC board
 
 A feature branch was created by the LibreELEC project to host a full-mainline based Amlogic support, the branch is called Amlogic. The temporary Project name is : ''Amlogic_GX''
 
@@ -79,7 +79,7 @@ Remove the eventual eMMC of the boardm insert the microSDCard, wait the second r
 
 That's it folks !
 
-=== Resources ===
+## Resources
   * [LibreELEC source repository](https://github.com/LibreELEC/LibreELEC.tv.git)
   * [LibreELEC Amlogic_GX feature branch](https://github.com/LibreELEC/LibreELEC.tv/tree/amlogic)
   * [LibreELEC wiki](https://libreelec.wiki)

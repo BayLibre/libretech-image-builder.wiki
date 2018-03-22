@@ -35,7 +35,7 @@ Please refer to https://libreelec.wiki/compile to prepare your host machine for 
 
 ## Building GBM LibreELEC for LibreTech-CC board
 
-A feature branch was created by the LibreELEC project to host a full-mainline based Amlogic support, the branch is called Amlogic. The temporary Project name is : ''Amlogic_GX''
+A feature branch was created by the LibreELEC project to host a full-mainline based Amlogic support, the branch is called Amlogic. The temporary Project name is : ``Amlogic_GX``
 
 
 You can download it by using GIT :
@@ -51,7 +51,7 @@ The branch is based using the following :
   * Linux Mainline compatible ARM Mali driver from https://github.com/superna9999/meson_gx_mali_450
   * libCEC with support for Linux Mainline CEC framework
 
-In the source, you will find the package files in : ''projects/Amlogic_GX''
+In the source, you will find the package files in : ``projects/Amlogic_GX``
 
 One more thing, the scripts can generate a 32bit or 64bit image ! This means you can build a LibreELEC image build in 32bit ARM (for compatibility for some Kodi extensions for example) or 64bit to leverage the new 64bit AArch64 ARM Architecture ! 
 
@@ -67,7 +67,7 @@ make ARCH=aarch64 PROJECT=Amlogic_GX DEVICE=LePotato image
 And wait ! Be careful to have enough free disk space, the build directory can take up to 20Gbytes since everything is rebuilt from source : compilers, kernel, ...
 
 When finished, the SDCard image will be available in the target/ directory, for example :
-''LibreELEC-LePotato.arm-9.0-devel-20180302173250-r28232-gcbf4d97-libretech-cc.img.gz''
+``LibreELEC-LePotato.arm-9.0-devel-20180302173250-r28232-gcbf4d97-libretech-cc.img.gz``
 
 Simply copy the file on the SDCard using (if your SDCard is on /dev/mmcblk0) :
 

@@ -1,9 +1,13 @@
 This technical note is focused on enabling the opengl acceleration provided by the mali on the libretech-cc s905x, within the LibreELEC distribution enabling the GBM OpenGL interface with Kodi. 
 
+
 The GBM (Graphic Buffer Management) API is a thin layer over DRM KMS (Linux Direct Rendering Manager - Kernel ModeSetting API) to handle the OpenGL buffers allocation without the overhead of having a compositor/desktop in between (X11 or Wayland Compositor for example). This can be resumed as a modern OpenGL FBDEV, because it permits full usage of the DRM KMS API with OpenGL acceleration.
 
+
 A very few project uses GBM, except some demos like KMSCube. But recently, the Kodi Project added a DRM KMS support for compositing, permitting it to support modern DRM KMS Graphics Drivers (like the mainline Amlogic Meson driver) and the GBM OpenGL API.
+
 We won't explain in details the DRM KMS/GBM Kodi implementation nor the LibreELEC build system, but we will explain what was added and how to rebuild such SDCard Image.
+
 
 If you want to play with this LibreELEC image using GBM, please download [this image](https://drive.google.com/open?id=1o_eXVFGdLzpa5EJM1T-djespqOSLh9QK) and flash it on an sdcard:
 
@@ -12,6 +16,7 @@ zcat your-image.img.gz | sudo dd of=<path-to-your-sdcard> bs=4M
 ```
 
 Plug the sdcard, power on the board and the LibreELEC splash screen should appear on the screen a few seconds later. The system will reboot once after preparing the SDCard data partition, then the Kodi interface will appear !
+
 If you have a HDMI CEC Enabled TV, you can wait until Kodi connects to the TV and control Kodi from the TV remote, or you can plug a Mouse to control the interface.
 
 Please note there is some limitations :
@@ -20,13 +25,18 @@ Please note there is some limitations :
 
 But the rendering of the Kodi interface will be done using the Mali GBM library, enabling very good performances with low overhead.
 
-The build scripts used to build LibreELEC are available here: [[https://github.com/LibreELEC/LibreELEC.tv|LibreELEC build system]].
+
+The build scripts used to build LibreELEC are available here: [[LibreELEC build system](ttps://github.com/LibreELEC/LibreELEC.tv).
+
+
 The build system is custom, bash scripts based, and based on the OpenELEC project.
+
 Please refer to https://libreelec.wiki/compile to prepare your host machine for building the LibreELEC distribution.
 
 ==== Building GBM LibreELEC for LibreTech-CC board : ====
 
 A feature branch was created by the LibreELEC project to host a full-mainline based Amlogic support, the branch is called Amlogic. The temporary Project name is : ''Amlogic_GX''
+
 
 You can download it by using GIT :
 
@@ -44,6 +54,7 @@ The branch is based using the following :
 In the source, you will find the package files in : ''projects/Amlogic_GX''
 
 One more thing, the scripts can generate a 32bit or 64bit image ! This means you can build a LibreELEC image build in 32bit ARM (for compatibility for some Kodi extensions for example) or 64bit to leverage the new 64bit AArch64 ARM Architecture ! 
+
 
 To build, you will simply need to run :
 

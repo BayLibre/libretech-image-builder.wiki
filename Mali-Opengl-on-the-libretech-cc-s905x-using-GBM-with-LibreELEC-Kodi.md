@@ -5,7 +5,7 @@ The GBM (Graphic Buffer Management) API is a thin layer over DRM KMS (Linux Dire
 A very few project uses GBM, except some demos like KMSCube. But recently, the Kodi Project added a DRM KMS support for compositing, permitting it to support modern DRM KMS Graphics Drivers (like the mainline Amlogic Meson driver) and the GBM OpenGL API.
 We won't explain in details the DRM KMS/GBM Kodi implementation nor the LibreELEC build system, but we will explain what was added and how to rebuild such SDCard Image.
 
-If you want to play with this LibreELEC image using GBM, please download [[https://drive.google.com/open?id=1o_eXVFGdLzpa5EJM1T-djespqOSLh9QK|this image]] and flash it on an sdcard:
+If you want to play with this LibreELEC image using GBM, please download [this image](https://drive.google.com/open?id=1o_eXVFGdLzpa5EJM1T-djespqOSLh9QK) and flash it on an sdcard:
 
 ```
 zcat your-image.img.gz | sudo dd of=<path-to-your-sdcard> bs=4M
@@ -69,7 +69,7 @@ Remove the eventual eMMC of the boardm insert the microSDCard, wait the second r
 That's it folks !
 
 === Resources ===
-  * [[https://github.com/LibreELEC/LibreELEC.tv.git|LibreELEC source repository]]
-  * [[https://github.com/LibreELEC/LibreELEC.tv/tree/amlogic|LibreELEC Amlogic_GX feature branch]]
-  * [[https://libreelec.wiki|LibreELEC wiki]]
-  * [[https://drive.google.com/open?id=1o_eXVFGdLzpa5EJM1T-djespqOSLh9QK|Demo Image Ready to Flash]]
+  * [LibreELEC source repository](https://github.com/LibreELEC/LibreELEC.tv.git)
+  * [LibreELEC Amlogic_GX feature branch](https://github.com/LibreELEC/LibreELEC.tv/tree/amlogic)
+  * [LibreELEC wiki](https://libreelec.wiki)
+  * [Demo Image Ready to Flash](https://drive.google.com/open?id=1o_eXVFGdLzpa5EJM1T-djespqOSLh9QK)
